@@ -44,4 +44,4 @@ This corpus has 2400 RGB images with 24 categories and 100 images per category, 
 
 FLIC, QLIC2, and HALIC were supposed to be benchmarked as well, however I couldn't do an in memory test as they are closed source, and to be honest I didn't feel like trying to reverse engineer 3 different image codecs for the sake of benchmarking them in memory, so they've been excluded. 
 
-Also, while L1C has other effort settings, no effort setting changed the file sizes by a significant amount, and appeared to change the results across different categories, which fits what their documentation says. As a result, I simply chose the fastest result L1C was able to put out, as their file size improvements across effort levels were neglible on this corpus.
+Also, while L1C has other effort settings, no effort setting changed the file sizes by a significant amount, and appeared to change the results across different categories, which fits what their documentation says. As a result, I simply chose the fastest result L1C was able to put out, as their file size improvements across effort levels were negligible on this corpus and I wanted to shine the best light on L1C to be fair.
